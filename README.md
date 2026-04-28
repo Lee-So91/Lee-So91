@@ -1,7 +1,6 @@
 <img width="945" height="945" alt="image" src="https://github.com/user-attachments/assets/2c15aac6-b67c-47ab-b811-7f3fe794ddec" /><h1 align="center">Hey 👋, I'm Leon Soans</h1>
 <p align="center">
   <img src="<img width="945" height="945" alt="image" src="https://github.com/user-attachments/assets/981b2886-33ad-4e8d-81dc-c4ffd2e384e7" />
-" width="140" style="border-radius:50%" />
 </p>
 
 <h2 align="center">Leon Soans</h2>
